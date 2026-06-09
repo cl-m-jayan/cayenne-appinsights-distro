@@ -1,0 +1,15 @@
+input_doc: sample.xlsx
+input_sheet: Sheet1
+input_directory: ./input
+output_directory: ./output
+template_path: ./評価シート_雛形.xlsx
+shuffle_results: false
+column_mapping:
+  id: 1
+  requirement: 2
+  info: 3
+  translation: 4
+  process_requirement: 5
+  determination: 6
+  reference: 7
+  justification: 8

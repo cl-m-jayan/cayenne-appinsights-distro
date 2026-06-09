@@ -1,0 +1,6 @@
+{
+  "requirement": "The software shall comply with MISRA C:2012 coding guidelines. Dynamic memory allocation (malloc/free) shall be prohibited, and all variables shall be initialized at declaration.",
+  "chapter_info": "Chapter 5: Coding Standards - This chapter defines coding rules and static analysis requirements for the embedded software.",
+  "id": "REQ-CODE-001",
+  "document": "Customer_Spec_v2.0"
+}

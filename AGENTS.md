@@ -1,0 +1,2 @@
+- Always use `uv` when executing Python
+- Always respond in Japanese
